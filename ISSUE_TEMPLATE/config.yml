@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General Question
+    url: https://github.com/made-after-dark/.github/issues/new
+    about: Ask a general question about the organization or tools
+
